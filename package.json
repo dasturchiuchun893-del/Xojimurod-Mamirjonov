@@ -1,0 +1,11 @@
+{
+  "name": "crime-city",
+  "version": "1.0.0",
+  "description": "Brauzerda ishlaydigan 3D ochiq dunyo o'yini (WebGL2)",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "python3 tests/smoke.py"
+  },
+  "engines": { "node": ">=18" }
+}
